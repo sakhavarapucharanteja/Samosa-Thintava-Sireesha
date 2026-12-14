@@ -47,17 +47,17 @@ export default function Navbar({
             )}
           </motion.div>
 
-          <div className="flex flex-col">
+          <div className="inline-flex flex-col items-center">
             <span className="font-display font-extrabold text-xl sm:text-2xl tracking-tight text-[#1E150E] leading-none group-hover:text-amber-900 transition-colors">
               SAMOSA THINTAVA
             </span>
 
-            <div className="flex items-center gap-2 mt-1.5">
-              <span className="h-[1.5px] w-5 bg-gradient-to-r from-amber-600 to-amber-400 rounded-full" />
-              <span className="text-xs sm:text-sm font-extrabold tracking-[0.26em] uppercase text-amber-700">
+            <div className="flex items-center justify-center gap-2.5 mt-1.5 w-full -ml-1">
+              <span className="h-[1.5px] flex-1 max-w-8 bg-gradient-to-r from-transparent via-amber-500 to-amber-600 rounded-full" />
+              <span className="text-xs sm:text-sm font-extrabold tracking-[0.24em] uppercase text-amber-700">
                 Sireesha
               </span>
-              <span className="h-[1.5px] w-5 bg-gradient-to-l from-amber-600 to-amber-400 rounded-full" />
+              <span className="h-[1.5px] flex-1 max-w-8 bg-gradient-to-l from-transparent via-amber-500 to-amber-600 rounded-full" />
             </div>
           </div>
         </a>
