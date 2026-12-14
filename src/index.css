@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-espresso: #FFFDF9;   /* Warm Ivory Page Background */
+  --color-roasted: #F6EFE6;    /* Soft Almond Card Surface */
+  --color-surface: #EDE2D2;    /* Elevated Hover Surface */
+  --color-gold: #D97706;       /* Rich Saffron Gold Accent */
+  --color-crimson: #DC2626;    /* Spicy Chili Accent */
+  --color-cream: #1E150E;      /* Deep Roasted Espresso Text */
+  --color-almond: #6B5847;     /* Warm Muted Brown Text */
+
+  --font-display: "Playfair Display", serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+}
+
+@layer utilities {
+  .glass-nav {
+    background: rgba(255, 253, 249, 0.88);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(217, 119, 6, 0.18);
+  }
+}
+
+.border-white\/10,
+.border-white\/5 {
+  border-color: rgba(30, 21, 14, 0.1) !important;
+}
+
+.bg-gold.text-espresso {
+  color: #FFFFFF !important;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FFFDF9;
+}
+::-webkit-scrollbar-thumb {
+  background: #D6C7B5;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D97706;
+}
+
+/* Custom Party Box & Brand Utilities */
+.font-display {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Smooth ticket shadow for Party Box summary */
+.party-ticket-shadow {
+  box-shadow: 0 20px 45px -15px rgba(30, 21, 14, 0.12),
+              0 4px 14px -4px rgba(217, 119, 6, 0.1);
+}
